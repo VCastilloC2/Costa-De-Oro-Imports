@@ -1,7 +1,7 @@
 # ============================
 # Etapa 1: Build
 # ============================
-FROM maven:3.9-eclipse-temurin-26 AS builder
+FROM maven:3.10.0-eclipse-temurin-27 AS builder
 
 WORKDIR /build
 
